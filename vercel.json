@@ -1,0 +1,12 @@
+{
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://otgopumbastbjnkhikjd.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im90Z29wdW1iYXN0Ympua2hpa2pkIiwicm9sZSI6ImFwcF9mc19hMzMyZjA3Ni1hM2ZlLTRiOGYtYTAzMi0xZjAwOTJjNmVmODlfYWdlbnRfMSIsImlhdCI6MTc3MzIwODgyOSwiZXhwIjoyMDg4NTY4ODI5fQ.wLSg0rOTk-3Gf6v-Oud3SjmHBztm9AkG_UUh7IlVhLo",
+    "SUPABASE_SERVICE_ROLE_KEY": "",
+    "SUPABASE_DB_SCHEMA": "fs_a332f076-a3fe-4b8f-a032-1f0092c6ef89_agent_1",
+    "VITE_SUPABASE_URL": "https://otgopumbastbjnkhikjd.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im90Z29wdW1iYXN0Ympua2hpa2pkIiwicm9sZSI6ImFwcF9mc19hMzMyZjA3Ni1hM2ZlLTRiOGYtYTAzMi0xZjAwOTJjNmVmODlfYWdlbnRfMSIsImlhdCI6MTc3MzIwODgyOSwiZXhwIjoyMDg4NTY4ODI5fQ.wLSg0rOTk-3Gf6v-Oud3SjmHBztm9AkG_UUh7IlVhLo",
+    "VITE_GOOGLE_CLIENT_ID": "1065078894672-rmp5kp8vfjns5rn9kp5psfp16g691043.apps.googleusercontent.com",
+    "VITE_GOOGLE_AUTH_PROXY": "https://designarena.ai/auth/google/callback"
+  }
+}
